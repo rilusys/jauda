@@ -1,0 +1,8 @@
+name = "jaudabot"
+main = "src/index.js"
+compatibility_date = "2026-06-07"
+
+# Use this to bind D1 or KV later
+# [[kv_namespaces]]
+# binding = "PRICE_CACHE"
+# id = "..."
